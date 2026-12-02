@@ -33,7 +33,7 @@ public class ClienteModel {
     /** Cédula de ciudadanía: solo dígitos, sin puntos ni guiones. */
     @NotBlank(message = "La cédela es obligatoria.")
     @Size(max = 15, message = "la cédula admite máximo 15 dígitos.")
-    @Pattern(regexp = "^[0-9]+$", message = "La cédula solo ádmite números, sin puntos ni guiones")
+    @Pattern(regexp = "^[0-9]+$", message = "La cédula solo admite números, sin puntos ni guiones")
     @Column(name = "cedula", nullable = false, unique = true, length = 15)
     private String cedula;
 
